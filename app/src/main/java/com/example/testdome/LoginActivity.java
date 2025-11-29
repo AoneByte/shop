@@ -38,7 +38,6 @@ public class LoginActivity extends AppCompatActivity implements View.OnClickList
 
     private Button btn_register;
 
-    private int checkboxbool = 0;
 
 
 
@@ -69,6 +68,7 @@ public class LoginActivity extends AppCompatActivity implements View.OnClickList
 
         btn_register = findViewById(R.id.btn_register);
         btn_register.setOnClickListener(this);
+
 
 
         getUserdata();
